@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lv Copier – Premium Xerox Solutions Chennai</title>
+  <link rel="icon" type="image/png" href="lv img dp01.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="scroll-animations.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== --------------------------------------------------------------------->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-lv"><h3>LV</h3></span>
+        <span class="logo-text"><h3>Copier</h3></span>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li class="has-dropdown">
+            <a href="#products" class="nav-link">Products <span class="arrow">▾</span></a>
+            <div class="dropdown-panel" id="product-slider">
+              <button class="slide-btn prev" id="prod-prev">&#8592;</button>
+              <div class="product-track-wrapper">
+                <div class="product-track" id="product-track">
+                  <div class="product-card">
+                    <div class="prod-icon">🖨️</div>
+                    <h4>Xerox</h4>
+                    <p>Mono Laser Printer</p>
+                  </div>
+                  <div class="product-card">
+                    <div class="prod-icon">🖨️</div>
+                    <h4>Canon</h4>
+                    <p>Color All-in-One</p>
+                  </div>
+                  <div class="product-card">
+                    <div class="prod-icon">🖨️</div>
+                    <h4>Konica</h4>
+                    <p>Office MFP</p>
+                  </div>
+                  <div class="product-card">
+                    <div class="prod-icon">📋</div>
+                    <h4>Kyocera</h4>
+                    <p>Enterprise Copier</p>
+                  </div>
+                  <div class="product-card">
+                    <div class="prod-icon">🗄️</div>
+                    <h4>Xerox PrimeLink</h4>
+                    <p>Production Series</p>
+                  </div>
+                  <div class="product-card">
+                    <div class="prod-icon">📠</div>
+                    <h4>Xerox WorkCentre</h4>
+                    <p>Multifunction Pro</p>
+                  </div>
+                </div>
+              </div>
+              <button class="slide-btn next" id="prod-next">&#8594;</button>
+            </div>
+          </li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO SLIDER ===== -------------------------------------------------->
+  <section class="hero" id="home">
+
+    <div class="hero-slider" id="hero-slider">
+      <div class="slide active" style="background-image: url('lv\ img\ 01.jpeg')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <p class="slide-tag">Precision. Performance. Print.</p>
+          <h1>Welcome to<br><span>Lv Copier</span></h1>
+          <p class="slide-desc">Empowering businesses with cutting-edge copier and printing technology.</p>
+          <a href="#contact" class="hero-btn">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="slide " style="background-image: url('https://images.unsplash.com/photo-1612198188060-c7c2a3b66eae?w=1600&q=80')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <p class="slide-tag">Precision. Performance. Print.</p>
+          <h1>Next-Gen Xerox<br><span>Solutions</span></h1>
+          <p class="slide-desc">Empowering businesses with cutting-edge copier and printing technology.</p>
+          <a href="#products" class="hero-btn">Explore Products</a>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=1600&q=80')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <p class="slide-tag">Built for Business</p>
+          <h1>Office-Grade<br><span>Printing Power</span></h1>
+          <p class="slide-desc">From small offices to large enterprises — we have the perfect copier for you.</p>
+          <a href="#services" class="hero-btn">Our Services</a>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1560472355-109703aa3edc?w=1600&q=80')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <p class="slide-tag">Trusted. Reliable. Fast.</p>
+          <h1>Premium Xerox<br><span>At Your Door</span></h1>
+          <p class="slide-desc">Sales, rental, and AMC services — complete copier solutions under one roof.</p>
+          <a href="#contact" class="hero-btn">Get a Quote</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Slider Controls --------------------------------------------------------------------------------------------------->
+    <div class="hero-controls">
+      <button class="hero-prev" id="hero-prev">&#8592;</button>
+      <div class="hero-dots" id="hero-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+      <button class="hero-next" id="hero-next">&#8594;</button>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== ------------------------------------------------------------------------------------------------->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-tag">Who We Are</div>
+      <h2 class="section-title">LV Copier – <span>Your Printing Partner</span></h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>LV Copier is a  No 1 Xerox Machine Delaler in Chennai offering photocopiers from <strong> Sales, Service, Rental</strong> and <strong>AMC</strong>. leading authorized dealer and service provider for Xerox products in Chennai. With over a decade of experience, we deliver top-quality copiers, printers, and multifunction devices to businesses of all sizes.</p>
+          <p>Our mission is simple: <strong>faster printing, less downtime, more productivity.</strong> We provide end-to-end solutions - from sales to AMC support — ensuring your office never skips a beat.</p>
+          <div class="about-stats">
+            <div class="stat"><span>10+</span><p>Years Experience</p></div>
+            <div class="stat"><span>100+</span><p>Happy Clients</p></div>
+            <div class="stat"><span>24/7</span><p>Support</p></div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-badge">Authorized<br>Xerox Dealer</div>
+          <div class="about-img-wrap">
+            <img src="Xerox machine page1 img.jpeg" alt="Xerox Copier"/>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== ---------------------------------------------------------------------->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-tag">What We Offer</div>
+      <h2 class="section-title">Our <span>Services</span></h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🛒</div>
+          <h3>Sales</h3>
+          <p>We offer high-quality photocopiers for businesses of all sizes from leading brands like
+             Canon, HP, Xerox, Sharp, Kyocera, and Konica Minolta.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🔧</div>
+          <h3>Service</h3>
+          <p>Our expert team ensures reliable performance, maximum uptime,
+             and timely doorstep support for smooth business operations.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📦</div>
+          <h3>Rentals</h3>
+          <p>Short and long-term rentals — flexible plans for events and offices.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🖨️</div>
+          <h3>Toner & Consumables</h3>
+          <p>Genuine Xerox toner cartridges and accessories at competitive prices.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">☁️</div>
+          <h3>Cloud Printing</h3>
+          <p>Smart cloud-connected printing solutions designed for modern workplaces.
+             Print, scan & manage documents securely from anywhere, improving productivity and workflow efficiency.
+          </p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📋</div>
+          <h3>Consultation</h3>
+          <p>Get free expert consultation to choose the right printing solution for your business. We analyze your requirements 
+             recommend cost-effective, high-performance options tailored to your needs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================PRODUCT STYLE 02 --============================-->
+<!-- ===== PRODUCTS ===== -->
+<section class="products section" id="products">
+  <div class="container">
+    <div class="section-tag">What We Sell</div>
+    <h2 class="section-title">Our <span>Product Range</span></h2>
+
+    <div class="product-showcase">
+      <button class="showcase-prev" id="showcase-prev" aria-label="Previous">&#8592;</button>
+
+      <div class="showcase-wrapper">
+        <div class="showcase-track" id="showcase-track">
+
+          <div class="showcase-card">
+            <div class="showcase-img">
+              <img src="xerox M1.jpeg" alt="Xerox Mono Laser Printer" loading="lazy" />
+            </div>
+            <h3>Xerox</h3>
+            <p class="prod-type">Mono Laser Printer</p>
+            <p>Compact, fast, and reliable. Perfect for small offices and home use.</p>
+            <a href="card.html" class="prod-btn">Enquire Now</a>
+          </div>
+
+          <div class="showcase-card">
+            <div class="showcase-img">
+              <img src="canon card 1 img.jpeg" alt="Canon Color All-in-One Printer" loading="lazy" />
+            </div>
+            <h3>Canon</h3>
+            <p class="prod-type">Color All-in-One</p>
+            <p>Vivid color printing, scanning, and copying in one powerful machine.</p>
+            <a href="card.html" class="prod-btn">Enquire Now</a>
+          </div>
+
+          <div class="showcase-card">
+            <div class="showcase-img">
+              <img src="konica card 1 img.jpeg" alt="Konica Office MFP" loading="lazy" />
+            </div>
+            <h3>Konica</h3>
+            <p class="prod-type">Office MFP</p>
+            <p>Smart, connected, and cloud-ready multifunction for medium offices.</p>
+            <a href="card.html" class="prod-btn">Enquire Now</a>
+          </div>
+
+          <div class="showcase-card">
+            <div class="showcase-img">
+              <img src="kyocera card 1 img.jpeg" alt="Kyocera Enterprise Copier" loading="lazy" />
+            </div>
+            <h3>Kyocera</h3>
+            <p class="prod-type">Enterprise Copier</p>
+            <p>High-volume performance built for enterprise-level demands.</p>
+            <a href="card.html" class="prod-btn">Enquire Now</a>
+          </div>
+
+          <div class="showcase-card">
+            <div class="showcase-img">
+              <img src="altalink card 1 img.jpeg" alt="Xerox PrimeLink Production Series" loading="lazy" />
+            </div>
+            <h3>Altalink</h3>
+            <p class="prod-type">Production Series</p>
+            <p>Professional-grade production printing with exceptional quality.</p>
+            <a href="card.html" class="prod-btn">Enquire Now</a>
+          </div>
+
+          <div class="showcase-card">
+            <div class="showcase-img">
+              <img src="xerox M1.jpeg" alt="Spares and Toners" loading="lazy" />
+            </div>
+            <h3>Spares & Toners</h3>
+            <p class="prod-type">Genuine Consumables</p>
+            <p>Print, scan, fax and copy — the all-in-one workhorse of the office.</p>
+            <a href="card.html" class="prod-btn">Enquire Now</a>
+          </div>
+
+        </div><!-- /showcase-track -->
+      </div><!-- /showcase-wrapper -->
+
+      <button class="showcase-next" id="showcase-next" aria-label="Next">&#8594;</button>
+    </div><!-- /product-showcase -->
+
+    <div class="showcase-dots" id="showcase-dots"></div>
+  </div>
+</section>
+
+   <!-- |||||||||||||||||||||||||||||||||PRODUCTS CARDS ENDED|||||||||||||||||||||||||||||||||||| -->
+
+
+  <!-- ===================================== CONTACT ========================================------------------>
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-tag">Reach Us</div>
+      <h2 class="section-title">Get In <span>Touch</span></h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <h4>Address</h4>
+              <p>8th Block Front Side 10/2 South Boag Road T.Nagar, Chennai – 600 017</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">☎️</span>
+            <div>
+              <h4>Phone</h4>
+              <p>93607 06260 | 9962130709
+              </p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">📩</span>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:lvcopiersolutions@gmail.com">lvcopiersolutions@gmail.com</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">🕐</span>
+            <div>
+              <h4>Working Hours</h4>
+              <p>Mon – Sat: 9:00 AM – 8:00 PM</p>
+            </div>
+          </div>
+        </div>
+        <form action="https://api.web3forms.com/submit" method="POST" class="contact-form" id="contact-form">
+          <div class="form-row">
+
+            <input type="hidden" name="access_key" value="77e3ae07-f7f7-432b-8c06-4fc951c5718d">
+
+            <input type="text" name="name" placeholder="Your Name" required/>
+
+            <input type="email" name="email" placeholder="Email Address" required/>
+
+            <input type="tel" name="phone"  placeholder="Mobile Number" required/>
+
+            <select name="subject" class="subject-select" required>
+
+              <option value="" disabled selected>Select Subject</option>
+
+              <option value="Sales Inquiry">Sales Inquiry</option>
+              <option value="Repair / AMC">Repair / AMC</option>
+              <option value="Rental">Rental</option>
+              <option value="Toner &amp; Supplies">Toner &amp; Supplies</option>
+              <option value="Cloud Printing">Cloud Printing</option>
+              <option value="General Inquiry">General Inquiry</option>
+
+            </select>
+
+          </div>
+          <textarea name="message" rows="5" placeholder="Your Message..."></textarea>
+          
+          <!-- From Uiverse.io by mi-series --> 
+          <div>
+            <button type="submit" class="btn"><i class="animation"></i>Send Message ➤<i class="animation"></i>
+            </button>
+       </div>
+          <!-- <button type="submit" class="submit-btn">Send Message ➤</button> -->
+        </form>
+      </div>
+    </div>
+  </section>
+
+   <!-- -----------Product slides animations -------------------->
+  <style>
+    :root {
+      --dark:   #ffffff;
+      --border: #efe9e9;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: #0A0A0A; }
+
+    .brand-scroll-section {
+      background: var(--dark);
+      padding: 44px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Edge fade */
+    .brand-scroll-section::before,
+    .brand-scroll-section::after {
+      content: '';
+      position: absolute;
+      top: 0; bottom: 0;
+      width: 100px;
+      z-index: 2;
+      pointer-events: none;
+    }
+    .brand-scroll-section::before {
+      left: 0;
+      background: linear-gradient(to right, var(--dark), transparent);
+    }
+    .brand-scroll-section::after {
+      right: 0;
+      background: linear-gradient(to left, var(--dark), transparent);
+    }
+
+    /* Track — JS moves this */
+    .scroll-track {
+      display: flex;
+      align-items: center;
+      width: max-content;
+      /* transform set by JS */
+    }
+
+    .brand-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 52px;
+      border-right: 1px solid var(--border);
+      height: 90px;
+      flex-shrink: 0;
+    }
+
+    .brand-item img {
+      height: 56px;
+      width: auto;
+      max-width: 160px;
+      object-fit: contain;
+      display: block;
+      /* fully visible, full colour */
+      opacity: 1;
+      filter: none;
+      transition: transform 0.25s ease;
+    }
+
+    .brand-item:hover img {
+      transform: scale(1.08);
+    }
+  </style>
+</head>
+<body>
+
+  <section class="brand-scroll-section" aria-label="Brand Partners">
+    <div class="scroll-track" id="scrollTrack">
+
+      <!-- SET A -->
+      <div class="brand-item"><img src="lv img dp01.jpeg" alt="Lv Copier" /></div>
+      <div class="brand-item"><img src="xerox img .jpeg" alt="Xerox" /></div>
+      <div class="brand-item"><img src="canon scrolling image.jpeg" alt="Canon" /></div>
+      <div class="brand-item"><img src="konica scrolling image.jpeg" alt="Konica Minolta" /></div>
+      <div class="brand-item"><img src="kyocera scrolling img.jpeg" alt="Kyocera" /></div>
+      <div class="brand-item"><img src="Altalink scrolling image.jpeg" alt="Altalink" /></div>
+
+      <!-- SET B — duplicate for seamless loop -->
+      <div class="brand-item"><img src="lv img dp01.jpeg" alt="Lv Copier" /></div>
+      <div class="brand-item"><img src="xerox img .jpeg" alt="Xerox" /></div>
+      <div class="brand-item"><img src="canon scrolling image.jpeg" alt="Canon" /></div>
+      <div class="brand-item"><img src="konica scrolling image.jpeg" alt="Konica Minolta" /></div>
+      <div class="brand-item"><img src="kyocera scrolling img.jpeg" alt="Kyocera" /></div>
+      <div class="brand-item"><img src="Altalink scrolling image.jpeg" alt="Altalink" /></div>
+
+    </div>
+  </section>
+
+  <script>
+    const track = document.getElementById('scrollTrack');
+    const section = track.closest('.brand-scroll-section');
+
+    // Timing config
+    const SLIDE_DURATION = 500;   // ms — how long each slide motion takes
+    const PAUSE_DURATION = 1800;  // ms — how long it holds still between slides
+
+    let offset = 0;         // current translateX in px (negative = moved left)
+    let halfWidth = 0;      // half of track width (the Set A width)
+    let itemWidth = 0;      // width of one item (card + padding)
+    let isHovered = false;
+    let animating = false;
+
+    // Wait for images to load so widths are correct
+    window.addEventListener('load', init);
+
+    function init() {
+      halfWidth = track.scrollWidth / 2;
+      const firstItem = track.children[0];
+      itemWidth = firstItem.getBoundingClientRect().width;
+      scheduleNext();
+    }
+
+    section.addEventListener('mouseenter', () => { isHovered = true; });
+    section.addEventListener('mouseleave', () => { isHovered = false; });
+
+    function scheduleNext() {
+      setTimeout(() => {
+        if (!isHovered) {
+          slideOne();
+        } else {
+          // Paused — check again shortly
+          scheduleNext();
+        }
+      }, PAUSE_DURATION);
+    }
+
+    function slideOne() {
+      if (animating) return;
+      animating = true;
+
+      const target = offset + itemWidth;
+
+      // Animate from offset → target over SLIDE_DURATION ms
+      const start = performance.now();
+      const from  = offset;
+
+      function step(now) {
+        const elapsed = now - start;
+        const progress = Math.min(elapsed / SLIDE_DURATION, 1);
+        // Ease in-out cubic
+        const ease = progress < 0.5
+          ? 4 * progress * progress * progress
+          : 1 - Math.pow(-2 * progress + 2, 3) / 2;
+
+        const current = from + (target - from) * ease;
+        track.style.transform = `translateX(-${current}px)`;
+
+        if (progress < 1) {
+          requestAnimationFrame(step);
+        } else {
+          offset = target;
+
+          // Seamless reset — if we've scrolled past Set A, jump back silently
+          if (offset >= halfWidth) {
+            offset = offset - halfWidth;
+            track.style.transition = 'none';
+            track.style.transform = `translateX(-${offset}px)`;
+          }
+
+          animating = false;
+          scheduleNext();
+        }
+      }
+
+      requestAnimationFrame(step);
+    }
+  </script>
+
+</body>
+</html>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo"><span class="logo-lv">LV</span><span class="logo-text">Copier</span></div>
+          <p>Your trusted Xerox dealer for premium printing and copying solutions. Quality, speed, and reliability — always.</p>
+          <div class="social-links">
+
+<!-- =============================================
+   ANIMATED SOCIAL ICONS — Copier Tech Footer
+   Paste this inside your footer section
+   ============================================= -->
+
+   <div class="social-icons">
+    <span class="social-label">Follow Us</span>
+    <div class="social-row">
+  
+      <!-- Facebook -->
+      <a href="https://www.facebook.com/share/1Ag5qktgsA/" class="social-btn" id="btn-fb" aria-label="Facebook" target="_blank" rel="noopener">
+        <div class="social-ring"></div>
+        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 
+          2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+        </svg>
+        <span class="social-tooltip">Facebook</span>
+      </a>
+               <!-- =====================IF I REMOVE PATH OVER HERE THE ICON SHOULD BE REMOVED==================== -->
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/lv_copier?igsh=MXJ6d2oxdGhqdWNpcw==" class="social-btn" id="btn-ig" aria-label="Instagram" target="_blank" rel="noopener">
+        <div class="social-ring"></div>
+        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 
+          4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771
+           4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 
+           6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014
+            15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+        </svg>
+        <span class="social-tooltip">Instagram</span>
+      </a>
+  
+      <!-- YouTube -->
+      <a href="https://youtube.com/@kannancopier7883?si=tYweWt92yKWaTJmz" class="social-btn" id="btn-yt" aria-label="YouTube" target="_blank" rel="noopener">
+        <div class="social-ring"></div>
+        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 
+          9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+        </svg>
+        <span class="social-tooltip">YouTube</span>
+      </a>
+  
+      <!-- X (Twitter) -->
+      <a href="#" class="social-btn" id="btn-x" aria-label="X / Twitter" target="_blank" rel="noopener">
+        <div class="social-ring"></div>
+        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+        </svg>
+        <span class="social-tooltip">X (Twitter)</span>
+      </a>
+  
+    </div>
+  </div>
+            
+            <!-- <a href="https://www.facebook.com/share/1Ag5qktgsA/">FB</a>
+            <a href="https://www.instagram.com/kannan_ks2505?igsh=MWQ0ZTFwc2t5MjkxeA==">IG</a>
+            <a href="#">X</a>
+            <a href="https://youtube.com/@kannancopier7883?si=tYweWt92yKWaTJmz">YT</a>
+             -->
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="card.html">Xerox</a></li>
+            <li><a href="card.html">Canon</a></li>
+            <li><a href="card.html">Konica</a></li>
+            <li><a href="card.html">Kyocera</a></li>
+            <li><a href="card.html">Toner & Consumables</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#contact">Sales</a></li>
+            <li><a href="#contact">Service</a></li>
+            <li><a href="#contact">Rentals</a></li>
+            <li><a href="#contact">Toner Supply</a></li>
+            <li><a href="#contact">Cloud Printing</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 LV Copier. All Rights Reserved. | Designed & Developed by <a href="https://www.instagram.com/snju._z?igsh=cGkxMmR0M2IyaXl0">Snjuv</a></p>
+      </div>
+    </div>
+  </footer>
+
+     <!--============= Floating Contact Buttons================================================== -->
+
+<!-- Floating Buttons HTML -->
+<div class="floating-buttons" id="floatingButtons">
+
+  <!-- Tooltip labels -->
+  <span class="float-tooltip" id="tooltipWA">Chat on WhatsApp</span>
+  <span class="float-tooltip" id="tooltipCall">Call Us Now</span>
+
+  <!-- WhatsApp -->
+  <a class="float-btn float-whatsapp"
+     href="https://wa.me/919360706260?text=Hello%2C%20I%27m%20interested%20in%20your%20products."
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Chat on WhatsApp"
+     id="btnWA">
+    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- Phone Call -->
+  <a class="float-btn float-call"
+     href="tel:+919360706260"
+     aria-label="Call Us"
+     id="btnCall">
+    <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+      <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+    </svg>
+  </a>
+</div>
+
+  <script src="script.js"></script>
+  <script src="scroll-animation.js"></script>
+  
+</body>
+</html>
